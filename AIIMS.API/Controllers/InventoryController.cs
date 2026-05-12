@@ -1,4 +1,4 @@
-﻿using AIIMS.Application.Services;
+using AIIMS.Application.Services;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
@@ -60,8 +60,23 @@ namespace AIIMS.API.Controllers
             return Ok("Stock transferred successfully");
         }
 
+        [HttpPost("return")]
+        public async Task<IActionResult> ProcessReturn(ReturnRequest request)
+        {
+            await _inventoryService.ProcessReturn(
+                request.ItemId,
+                request.LocationId,
+                request.Quantity,
+                request.Reason,
+                request.Notes,
+                request.UserId
+            );
+
+            return Ok("Return processed successfully");
+        }
+
         // ========================
-        // READ APIs (NEW)
+        // READ APIs
         // ========================
 
         [HttpGet("items")]
@@ -78,11 +93,33 @@ namespace AIIMS.API.Controllers
             return Ok(stock);
         }
 
+        [HttpGet("item/{itemId}/detail")]
+        public async Task<IActionResult> GetItemDetail(int itemId)
+        {
+            var detail = await _inventoryService.GetItemDetail(itemId);
+            if (detail == null) return NotFound();
+            return Ok(detail);
+        }
+
         [HttpGet("transactions")]
         public async Task<IActionResult> GetTransactions()
         {
             var transactions = await _inventoryService.GetAllTransactions();
             return Ok(transactions);
+        }
+
+        [HttpGet("locations")]
+        public async Task<IActionResult> GetLocations()
+        {
+            var locations = await _inventoryService.GetAllLocations();
+            return Ok(locations);
+        }
+
+        [HttpPut("item/{itemId}/barcode")]
+        public async Task<IActionResult> RefreshBarcode(int itemId)
+        {
+            await _inventoryService.RefreshBarcode(itemId);
+            return Ok("Barcode refreshed successfully");
         }
     }
 
@@ -112,6 +149,16 @@ namespace AIIMS.API.Controllers
         public int FromLocationId { get; set; }
         public int ToLocationId { get; set; }
         public int Quantity { get; set; }
+        public int UserId { get; set; }
+    }
+
+    public class ReturnRequest
+    {
+        public int ItemId { get; set; }
+        public int LocationId { get; set; }
+        public int Quantity { get; set; }
+        public string Reason { get; set; } = string.Empty;
+        public string? Notes { get; set; }
         public int UserId { get; set; }
     }
 }

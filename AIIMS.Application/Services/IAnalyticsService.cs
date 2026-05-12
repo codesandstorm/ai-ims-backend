@@ -1,4 +1,4 @@
-﻿using AIIMS.Domain.Entities;
+using AIIMS.Domain.Entities;
 
 namespace AIIMS.Application.Services
 {
@@ -9,5 +9,14 @@ namespace AIIMS.Application.Services
         Task<List<Stock>> GetLowStockItems();
 
         Task GenerateReorderSuggestions();
+
+        // Forecast
+        Task<List<DemandForecast>> GetForecast(int itemId);
+
+        // Trends
+        Task<object> GetTrends(int itemId);
+
+        // Dashboard summary
+        Task<object> GetDashboardSummary();
     }
 }

@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\ASUS\\source\\repos\\AI-IMS\\AIIMS.Domain\\AIIMS.Domain.csproj": {}
+    "C:\\Users\\Medhansh Rathod\\Desktop\\medhansh\\aiims\\ai-ims-backend\\AIIMS.Domain\\AIIMS.Domain.csproj": {}
   },
   "projects": {
-    "C:\\Users\\ASUS\\source\\repos\\AI-IMS\\AIIMS.Domain\\AIIMS.Domain.csproj": {
+    "C:\\Users\\Medhansh Rathod\\Desktop\\medhansh\\aiims\\ai-ims-backend\\AIIMS.Domain\\AIIMS.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\ASUS\\source\\repos\\AI-IMS\\AIIMS.Domain\\AIIMS.Domain.csproj",
+        "projectUniqueName": "C:\\Users\\Medhansh Rathod\\Desktop\\medhansh\\aiims\\ai-ims-backend\\AIIMS.Domain\\AIIMS.Domain.csproj",
         "projectName": "AIIMS.Domain",
-        "projectPath": "C:\\Users\\ASUS\\source\\repos\\AI-IMS\\AIIMS.Domain\\AIIMS.Domain.csproj",
-        "packagesPath": "C:\\Users\\ASUS\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\ASUS\\source\\repos\\AI-IMS\\AIIMS.Domain\\obj\\",
+        "projectPath": "C:\\Users\\Medhansh Rathod\\Desktop\\medhansh\\aiims\\ai-ims-backend\\AIIMS.Domain\\AIIMS.Domain.csproj",
+        "packagesPath": "C:\\Users\\Medhansh Rathod\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Medhansh Rathod\\Desktop\\medhansh\\aiims\\ai-ims-backend\\AIIMS.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\ASUS\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Medhansh Rathod\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -65,7 +65,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.200-preview.0.26103.119/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",

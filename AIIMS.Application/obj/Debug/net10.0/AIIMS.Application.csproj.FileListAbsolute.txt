@@ -14,3 +14,19 @@ C:\Users\ASUS\source\repos\AI-IMS\AIIMS.Application\obj\Debug\net10.0\AIIMS.Appl
 C:\Users\ASUS\source\repos\AI-IMS\AIIMS.Application\obj\Debug\net10.0\refint\AIIMS.Application.dll
 C:\Users\ASUS\source\repos\AI-IMS\AIIMS.Application\obj\Debug\net10.0\AIIMS.Application.pdb
 C:\Users\ASUS\source\repos\AI-IMS\AIIMS.Application\obj\Debug\net10.0\ref\AIIMS.Application.dll
+C:\Users\Medhansh Rathod\Desktop\medhansh\aiims\ai-ims-backend\AIIMS.Application\bin\Debug\net10.0\AIIMS.Application.deps.json
+C:\Users\Medhansh Rathod\Desktop\medhansh\aiims\ai-ims-backend\AIIMS.Application\bin\Debug\net10.0\AIIMS.Application.dll
+C:\Users\Medhansh Rathod\Desktop\medhansh\aiims\ai-ims-backend\AIIMS.Application\bin\Debug\net10.0\AIIMS.Application.pdb
+C:\Users\Medhansh Rathod\Desktop\medhansh\aiims\ai-ims-backend\AIIMS.Application\bin\Debug\net10.0\AIIMS.Domain.dll
+C:\Users\Medhansh Rathod\Desktop\medhansh\aiims\ai-ims-backend\AIIMS.Application\bin\Debug\net10.0\AIIMS.Domain.pdb
+C:\Users\Medhansh Rathod\Desktop\medhansh\aiims\ai-ims-backend\AIIMS.Application\obj\Debug\net10.0\AIIMS.Application.csproj.AssemblyReference.cache
+C:\Users\Medhansh Rathod\Desktop\medhansh\aiims\ai-ims-backend\AIIMS.Application\obj\Debug\net10.0\AIIMS.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Medhansh Rathod\Desktop\medhansh\aiims\ai-ims-backend\AIIMS.Application\obj\Debug\net10.0\AIIMS.Application.AssemblyInfoInputs.cache
+C:\Users\Medhansh Rathod\Desktop\medhansh\aiims\ai-ims-backend\AIIMS.Application\obj\Debug\net10.0\AIIMS.Application.AssemblyInfo.cs
+C:\Users\Medhansh Rathod\Desktop\medhansh\aiims\ai-ims-backend\AIIMS.Application\obj\Debug\net10.0\AIIMS.Application.csproj.CoreCompileInputs.cache
+C:\Users\Medhansh Rathod\Desktop\medhansh\aiims\ai-ims-backend\AIIMS.Application\obj\Debug\net10.0\AIIMS.Application.sourcelink.json
+C:\Users\Medhansh Rathod\Desktop\medhansh\aiims\ai-ims-backend\AIIMS.Application\obj\Debug\net10.0\AIIMS.Ap.C92E3559.Up2Date
+C:\Users\Medhansh Rathod\Desktop\medhansh\aiims\ai-ims-backend\AIIMS.Application\obj\Debug\net10.0\AIIMS.Application.dll
+C:\Users\Medhansh Rathod\Desktop\medhansh\aiims\ai-ims-backend\AIIMS.Application\obj\Debug\net10.0\refint\AIIMS.Application.dll
+C:\Users\Medhansh Rathod\Desktop\medhansh\aiims\ai-ims-backend\AIIMS.Application\obj\Debug\net10.0\AIIMS.Application.pdb
+C:\Users\Medhansh Rathod\Desktop\medhansh\aiims\ai-ims-backend\AIIMS.Application\obj\Debug\net10.0\ref\AIIMS.Application.dll

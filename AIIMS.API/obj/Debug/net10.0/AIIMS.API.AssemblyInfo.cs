@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AIIMS.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4a6c65714378cc77a64ea753c54a9880f0ad209a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+eb75eb766c7d21c3ef2a8407724c2450b3128876")]
 [assembly: System.Reflection.AssemblyProductAttribute("AIIMS.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AIIMS.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
