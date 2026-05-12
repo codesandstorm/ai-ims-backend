@@ -19,6 +19,7 @@ import {
   FileText,
   Users,
   Warehouse,
+  MessageSquare,
 } from 'lucide-react';
 
 const navItems = [
@@ -26,6 +27,7 @@ const navItems = [
   { to: '/inventory', icon: Package, label: 'Inventory', group: 'Main' },
   { to: '/transactions', icon: ArrowLeftRight, label: 'Transactions', group: 'Main' },
   { to: '/analytics', icon: BarChart3, label: 'Analytics', group: 'Main' },
+  { to: '/chatbot', icon: MessageSquare, label: 'AI Assistant', group: 'Main' },
   { to: '/suppliers', icon: Truck, label: 'Suppliers', group: 'Operations' },
   { to: '/purchase-orders', icon: FileText, label: 'Purchase Orders', group: 'Operations' },
   { to: '/warehouse', icon: Warehouse, label: 'Warehouse', group: 'Operations' },

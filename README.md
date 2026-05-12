@@ -1,6 +1,6 @@
 # 🏥 AIIMS — AI-Powered Inventory Management System
 
-A modern, enterprise-grade **Inventory Management System** with a **React** dashboard frontend and an **ASP.NET Core (.NET 10)** backend, built following **Clean Architecture** principles. Designed for hospitals, warehouses, and large-scale inventory operations with built-in analytics, JWT authentication, and Docker-ready deployment.
+A modern, enterprise-grade **Inventory Management System** with a **React** dashboard frontend and an **ASP.NET Core (.NET 10)** backend, built following **Clean Architecture** principles. Features a built-in **AI-powered Inventory Assistant** for real-time warehouse decision support. Designed for hospitals, warehouses, and large-scale inventory operations with built-in analytics, conversational AI, JWT authentication, and Docker-ready deployment.
 
 ---
 
@@ -10,6 +10,7 @@ A modern, enterprise-grade **Inventory Management System** with a **React** dash
 - **Inventory Management** — Full stock-in, stock-out, and transfer workflows
 - **Transaction Ledger** — Searchable, paginated log of every inventory movement
 - **Advanced Analytics** — Dead-stock detection, low-stock alerts, and reorder suggestions with interactive charts (Recharts)
+- **🤖 AI Inventory Assistant** — Conversational AI chatbot powered by Claude with live data injection, smart offline fallback, and warehouse analyst-grade recommendations
 - **JWT Authentication** — Secure login with automatic token refresh and 401 interception
 - **Responsive UI** — Collapsible sidebar, mobile-friendly layout powered by Tailwind CSS 4
 - **Dark Mode Ready** — Sleek dark-themed dashboard built for extended use
@@ -86,6 +87,7 @@ The frontend is a single-page application located in `ai-ims-frontend/` that pro
 | **Inventory**     | `/inventory`      | Searchable inventory table with stock levels per item        |
 | **Transactions**  | `/transactions`   | Paginated transaction log with type filters                  |
 | **Analytics**     | `/analytics`      | Dead-stock, low-stock, and reorder charts & tables           |
+| **AI Assistant**  | `/chatbot`        | Conversational AI inventory analyst with live data context   |
 
 ### Frontend Project Structure
 
@@ -101,7 +103,8 @@ ai-ims-frontend/
 │   │   └── StatCard.jsx           # KPI stat card with icon & trend
 │   ├── hooks/
 │   │   ├── useAuth.jsx            # Auth context & provider (login/logout/token)
-│   │   └── useFetch.js            # Generic data-fetching hook
+│   │   ├── useFetch.js            # Generic data-fetching hook
+│   │   └── useInventoryContext.js # AI context: live data aggregation + system prompt builder
 │   ├── layouts/
 │   │   └── DashboardLayout.jsx    # Sidebar + topbar shell with navigation
 │   ├── pages/
@@ -109,12 +112,15 @@ ai-ims-frontend/
 │   │   ├── DashboardPage.jsx      # Main dashboard with stat cards & charts
 │   │   ├── InventoryPage.jsx      # Inventory listing
 │   │   ├── TransactionsPage.jsx   # Transaction history
-│   │   └── AnalyticsPage.jsx      # Analytics & visualizations
+│   │   ├── AnalyticsPage.jsx      # Analytics & visualizations
+│   │   └── ChatbotPage.jsx        # AI Inventory Assistant chat interface
 │   ├── services/
 │   │   ├── api.js                 # Axios instance with JWT interceptors
 │   │   ├── authService.js         # Login API calls
 │   │   ├── inventoryService.js    # Inventory & transaction API calls
-│   │   └── analyticsService.js    # Analytics API calls
+│   │   ├── analyticsService.js    # Analytics API calls
+│   │   ├── chatbotService.js      # Anthropic API relay client
+│   │   └── mockChatService.js     # Smart offline fallback AI
 │   ├── utils/
 │   │   └── formatters.js          # Number, date, and currency formatters
 │   ├── App.jsx                    # Root component with routing
@@ -212,6 +218,241 @@ The system models a comprehensive inventory domain with **29 entities** organize
 | GET    | `/api/analytics/deadstock/{days}`  | Get items with no movement in N days     |
 | GET    | `/api/analytics/low-stock`         | Get items below stock threshold          |
 | POST   | `/api/analytics/generate-reorder`  | Auto-generate reorder suggestions        |
+
+### AI Chat (`/api/chat`) — *Requires Auth*
+
+| Method | Endpoint            | Description                                      |
+| ------ | ------------------- | ------------------------------------------------ |
+| POST   | `/api/chat/relay`   | Secure relay to Anthropic Claude API              |
+
+**Request Body** (forwarded as-is to Anthropic):
+```json
+{
+  "model": "claude-sonnet-4-20250514",
+  "max_tokens": 1024,
+  "system": "<dynamically generated system prompt with live inventory data>",
+  "messages": [
+    { "role": "user", "content": "Show low stock items" }
+  ]
+}
+```
+
+**Response:** Returns the raw Anthropic API response JSON to the frontend.
+
+---
+
+## 🤖 AI Inventory Assistant
+
+The AI-IMS platform includes a fully integrated **AI-powered warehouse assistant** built directly into the React dashboard. The assistant combines live warehouse inventory data, analytics endpoints, reorder intelligence, deadstock analysis, and conversational AI to provide a **real-time inventory decision support experience** for warehouse managers and staff.
+
+### Core AI Capabilities
+
+| Capability | Description |
+| --- | --- |
+| 📦 Stock Analysis | Analyze live inventory stock levels with exact quantities |
+| 🔴 Stockout Detection | Identify low-stock and critical stockout risks |
+| 🔄 Reorder Intelligence | Generate smart reorder recommendations with supplier info |
+| 📊 Deadstock Analysis | Identify idle inventory with liquidation strategies |
+| 📋 Transaction Insights | Summarize warehouse activity and detect anomalies |
+| 💰 Financial Risk | Calculate overstock cost, dead capital, and revenue risk |
+| 🏭 Health Assessment | Warehouse health scoring with prioritized actions |
+| 🏷️ Discount Strategy | Deadstock clearance pricing and bundle recommendations |
+
+The assistant behaves like a **real warehouse operations analyst** — not a generic chatbot.
+
+---
+
+### 🧠 AI Architecture — Request Flow
+
+```
+User Message
+    │
+    ▼
+React Chat UI (ChatbotPage.jsx)
+    │
+    ├─── useInventoryContext.js
+    │    ├── GET  /api/inventory/items
+    │    ├── GET  /api/analytics/low-stock
+    │    ├── GET  /api/analytics/deadstock/30
+    │    ├── GET  /api/inventory/transactions
+    │    └── POST /api/analytics/generate-reorder
+    │    └──▶ Builds dynamic system prompt with live data
+    │
+    ▼
+chatbotService.js
+    │
+    ├── PRIMARY PATH:
+    │   Axios POST → /api/chat/relay (JWT attached)
+    │       │
+    │       ▼
+    │   ChatController.cs (.NET Backend)
+    │       ├── JWT Validation
+    │       ├── Anthropic API Key Injection (server-side)
+    │       ├── Forward to https://api.anthropic.com/v1/messages
+    │       └── Return Claude response to frontend
+    │
+    └── FALLBACK PATH (automatic on any error):
+        mockChatService.js
+            ├── Keyword-based Intent Detection
+            ├── Smart Warehouse Analyst Responses
+            ├── Rich Markdown Report Generation
+            └── Realistic 800–1500ms Simulated Delay
+```
+
+---
+
+### 🔐 Secure Anthropic Relay
+
+The chatbot **never exposes Anthropic API keys to the frontend**. All AI requests flow through a secure backend relay:
+
+| Layer | Responsibility |
+| --- | --- |
+| **Frontend** | Sends authenticated `POST /api/chat/relay` with JWT token |
+| **ChatController.cs** | Validates JWT, injects `x-api-key` header, forwards to Anthropic |
+| **Anthropic API** | Processes the Claude request, returns AI response |
+| **Backend** | Returns response JSON to frontend, handles errors as 502 |
+
+**Security benefits:**
+- Zero API key exposure to browser / network inspector
+- JWT-protected AI access — only authenticated users can use the assistant
+- Centralized request logging and observability
+- Server-side timeout handling (30 seconds)
+- Graceful error responses (`502 — AI service unavailable`)
+
+---
+
+### ⚡ Smart Offline Fallback System
+
+A production-grade fallback ensures the AI assistant **always responds**, even when:
+
+- Anthropic API is unreachable
+- Internet connection is lost
+- API rate limits are hit
+- Backend relay fails
+- API key is missing or expired
+
+The system automatically and silently switches to **Demo Mode**, powered by `mockChatService.js`:
+
+| Status | Indicator | Meaning |
+| --- | --- | --- |
+| 🟢 AI Connected | Green badge | Live Anthropic Claude AI is active |
+| 🟡 Demo Mode | Amber badge | Offline smart fallback is active |
+
+This guarantees **uninterrupted demo and presentation capability** with zero configuration.
+
+---
+
+### 🧩 Mock AI Intelligence
+
+The mock service provides warehouse analyst-quality responses with:
+
+| Feature | Implementation |
+| --- | --- |
+| Intent Detection | 12 keyword categories mapped to response generators |
+| Warehouse Context | Realistic dummy data: 10 items, 3 deadstock, 3 suppliers, 5 transactions |
+| Markdown Responses | Tables, bullet lists, headers, bold highlights, emoji indicators |
+| Simulated Delay | Random 800–1500ms delay to mimic real AI processing |
+| Response Variation | 2–3 variants per intent to avoid repetitive answers |
+| Financial Metrics | ₹ currency with realistic cost/risk calculations |
+| Actionable Insights | Reorder quantities, supplier contacts, discount strategies |
+
+**Supported Intents:**
+
+```
+low stock · deadstock · reorder · inventory health · transactions
+financial risk · discount strategy · supplier returns
+barcode/GPS (future) · demand forecast · greeting · general
+```
+
+---
+
+### 📊 Live Inventory Context Injection
+
+Before **every AI request**, the system dynamically fetches fresh warehouse data from 5 endpoints in parallel:
+
+```bash
+GET  /api/inventory/items           # Full item list (capped at 100)
+GET  /api/analytics/low-stock       # Below-threshold items
+GET  /api/analytics/deadstock/30    # No movement in 30 days
+GET  /api/inventory/transactions    # Recent movements (last 20)
+POST /api/analytics/generate-reorder # Reorder suggestions
+```
+
+This data is formatted into a structured **system prompt** injected into every Claude request, ensuring responses are always **context-aware and data-driven** — never hallucinated.
+
+**Optimizations:**
+- 60-second cache prevents redundant API calls
+- `Promise.allSettled()` ensures partial failures don't block the chat
+- Failed endpoints are noted in the system prompt as "Data unavailable"
+- Items capped at 100, transactions at 20 for token efficiency
+
+---
+
+### 🖥️ AI Chat UI Features
+
+| Feature | Description |
+| --- | --- |
+| Full-Screen Chat Interface | Integrated inside the dashboard layout with dark theme |
+| Typing Indicator | Animated 3-dot bounce while AI is processing |
+| Markdown Rendering | Tables, bold text, bullet lists, headers, code spans |
+| Quick Action Chips | 6 one-click prompts: health check, low stock, deadstock, reorder, financial risk, activity |
+| Copy Message | Clipboard copy button on every AI response |
+| Auto Scroll | Always focuses the latest message |
+| Auto Resize Input | Textarea grows with content, max 4 lines |
+| Character Counter | 500-char limit with amber warning at 80% |
+| Message Timestamps | Every message tracked with formatted time |
+| Clear Chat | Reset conversation instantly, keeps welcome message |
+| Connection Status | Real-time 🟢 AI Connected / 🟡 Demo Mode indicator |
+
+---
+
+### ⚙️ AI Performance Optimizations
+
+| Optimization | Purpose |
+| --- | --- |
+| 60-second data cache | Reduce unnecessary API traffic between messages |
+| Parallel API fetching | `Promise.allSettled()` for faster context loading |
+| 20-message history cap | Reduced token usage per Claude request |
+| Axios JWT interceptors | Automatic auth handling, no manual token management |
+| Named `HttpClient` | Efficient backend HTTP connection reuse |
+| Lazy fallback activation | Mock service loaded only when needed |
+| Capped system prompt | Max 100 items + 20 transactions to stay within token limits |
+
+---
+
+### 📁 AI Chatbot File Structure
+
+```
+AIIMS.API/
+└── Controllers/
+    └── ChatController.cs           # Secure Anthropic API relay
+
+ai-ims-frontend/src/
+├── pages/
+│   └── ChatbotPage.jsx             # Full chat UI with fallback wiring
+├── services/
+│   ├── chatbotService.js           # Anthropic relay client (Axios + JWT)
+│   └── mockChatService.js          # Smart offline fallback (12 intents)
+└── hooks/
+    └── useInventoryContext.js      # Live data aggregation + system prompt builder
+```
+
+---
+
+### 🔮 Planned AI Enhancements
+
+| Feature | Status |
+| --- | --- |
+| Predictive demand forecasting | 🔜 Coming Soon |
+| Voice-enabled warehouse assistant | 🔜 Planned |
+| OCR invoice scanning | 🔜 Planned |
+| Barcode intelligence & expiry alerts | 🔜 Planned |
+| GPS warehouse zone tracking | 🔜 Planned |
+| Multi-language AI support | 🔜 Planned |
+| AI-generated procurement planning | 🔜 Planned |
+| Export AI reports to PDF/Excel | 🔜 Planned |
+| Smart supplier recommendations | 🔜 Planned |
+| Inventory anomaly detection | 🔜 Planned |
 
 ---
 
@@ -345,8 +586,9 @@ ai-ims-backend/
 │   ├── Controllers/
 │   │   ├── AuthController.cs           # Login endpoint
 │   │   ├── InventoryController.cs      # Stock CRUD & transfers
-│   │   └── AnalyticsController.cs      # Dead stock, low stock, reorder
-│   ├── Program.cs                      # DI, middleware, JWT config
+│   │   ├── AnalyticsController.cs      # Dead stock, low stock, reorder
+│   │   └── ChatController.cs           # Secure Anthropic AI relay
+│   ├── Program.cs                      # DI, middleware, JWT, HttpClient config
 │   ├── appsettings.json
 │   └── appsettings.Development.json
 │
@@ -420,6 +662,7 @@ curl -X POST http://localhost:8080/api/inventory/stock-in \
 | `Jwt__Key`                              | JWT signing secret key       |
 | `Jwt__Issuer`                           | JWT issuer claim             |
 | `Jwt__Audience`                         | JWT audience claim           |
+| `Anthropic__ApiKey`                     | Anthropic Claude API key (optional — mock fallback works without it) |
 
 ### Frontend
 
@@ -436,5 +679,5 @@ This project is proprietary. All rights reserved.
 ---
 
 <p align="center">
-  Built with ❤️ using .NET 10, React 19 & Clean Architecture
+  Built with ❤️ using .NET 10, React 19, Claude AI & Clean Architecture
 </p>

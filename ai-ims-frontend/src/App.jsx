@@ -13,6 +13,7 @@ import SuppliersPage from './pages/SuppliersPage';
 import PurchaseOrdersPage from './pages/PurchaseOrdersPage';
 import UsersPage from './pages/UsersPage';
 import WarehousePage from './pages/WarehousePage';
+import ChatbotPage from './pages/ChatbotPage';
 
 export default function App() {
   return (
@@ -40,6 +41,7 @@ export default function App() {
               <Route path="/purchase-orders" element={<PurchaseOrdersPage />} />
               <Route path="/users" element={<UsersPage />} />
               <Route path="/warehouse" element={<WarehousePage />} />
+              <Route path="/chatbot" element={<ChatbotPage />} />
             </Route>
 
             {/* Catch-all redirect */}

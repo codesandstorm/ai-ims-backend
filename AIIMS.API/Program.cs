@@ -53,6 +53,15 @@ builder.Services.AddScoped<IWarehouseService, WarehouseService>();
 builder.Services.AddScoped<IAlertService, AlertService>();
 
 // =============================
+// HTTP CLIENT (Anthropic relay)
+// =============================
+builder.Services.AddHttpClient("anthropic", client =>
+{
+    client.BaseAddress = new Uri("https://api.anthropic.com/");
+    client.Timeout = TimeSpan.FromSeconds(30);
+});
+
+// =============================
 // CORS (for frontend dev)
 // =============================
 builder.Services.AddCors(options =>

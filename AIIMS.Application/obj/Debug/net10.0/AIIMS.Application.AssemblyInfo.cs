@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AIIMS.Application")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0d5c3d042cd9bbb43d54dfc36f67ff8013ac0571")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b1faacf9e012b1bb58483fe5675231b91e6e6642")]
 [assembly: System.Reflection.AssemblyProductAttribute("AIIMS.Application")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AIIMS.Application")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
