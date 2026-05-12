@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "IfG5n4XAwiQ=",
+  "dgSpecHash": "Gk7eydkXBl4=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Medhansh Rathod\\Desktop\\medhansh\\aiims\\ai-ims-backend\\AIIMS.Domain\\AIIMS.Domain.csproj",
+  "projectFilePath": "C:\\ai-ims-backend\\AIIMS.Domain\\AIIMS.Domain.csproj",
   "expectedPackageFiles": [],
   "logs": []
 }

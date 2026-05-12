@@ -38,3 +38,23 @@ C:\Users\Medhansh Rathod\Desktop\medhansh\aiims\ai-ims-backend\AIIMS.Infrastruct
 C:\Users\Medhansh Rathod\Desktop\medhansh\aiims\ai-ims-backend\AIIMS.Infrastructure\obj\Debug\net10.0\AIIMS.Infrastructure.pdb
 C:\Users\Medhansh Rathod\Desktop\medhansh\aiims\ai-ims-backend\AIIMS.Infrastructure\obj\Debug\net10.0\AIIMS.Infrastructure.genruntimeconfig.cache
 C:\Users\Medhansh Rathod\Desktop\medhansh\aiims\ai-ims-backend\AIIMS.Infrastructure\obj\Debug\net10.0\ref\AIIMS.Infrastructure.dll
+C:\ai-ims-backend\AIIMS.Infrastructure\bin\Debug\net10.0\AIIMS.Infrastructure.deps.json
+C:\ai-ims-backend\AIIMS.Infrastructure\bin\Debug\net10.0\AIIMS.Infrastructure.runtimeconfig.json
+C:\ai-ims-backend\AIIMS.Infrastructure\bin\Debug\net10.0\AIIMS.Infrastructure.dll
+C:\ai-ims-backend\AIIMS.Infrastructure\bin\Debug\net10.0\AIIMS.Infrastructure.pdb
+C:\ai-ims-backend\AIIMS.Infrastructure\bin\Debug\net10.0\AIIMS.Application.dll
+C:\ai-ims-backend\AIIMS.Infrastructure\bin\Debug\net10.0\AIIMS.Domain.dll
+C:\ai-ims-backend\AIIMS.Infrastructure\bin\Debug\net10.0\AIIMS.Application.pdb
+C:\ai-ims-backend\AIIMS.Infrastructure\bin\Debug\net10.0\AIIMS.Domain.pdb
+C:\ai-ims-backend\AIIMS.Infrastructure\obj\Debug\net10.0\AIIMS.Infrastructure.csproj.AssemblyReference.cache
+C:\ai-ims-backend\AIIMS.Infrastructure\obj\Debug\net10.0\AIIMS.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\ai-ims-backend\AIIMS.Infrastructure\obj\Debug\net10.0\AIIMS.Infrastructure.AssemblyInfoInputs.cache
+C:\ai-ims-backend\AIIMS.Infrastructure\obj\Debug\net10.0\AIIMS.Infrastructure.AssemblyInfo.cs
+C:\ai-ims-backend\AIIMS.Infrastructure\obj\Debug\net10.0\AIIMS.Infrastructure.csproj.CoreCompileInputs.cache
+C:\ai-ims-backend\AIIMS.Infrastructure\obj\Debug\net10.0\AIIMS.Infrastructure.sourcelink.json
+C:\ai-ims-backend\AIIMS.Infrastructure\obj\Debug\net10.0\AIIMS.In.34A800EE.Up2Date
+C:\ai-ims-backend\AIIMS.Infrastructure\obj\Debug\net10.0\AIIMS.Infrastructure.dll
+C:\ai-ims-backend\AIIMS.Infrastructure\obj\Debug\net10.0\refint\AIIMS.Infrastructure.dll
+C:\ai-ims-backend\AIIMS.Infrastructure\obj\Debug\net10.0\AIIMS.Infrastructure.pdb
+C:\ai-ims-backend\AIIMS.Infrastructure\obj\Debug\net10.0\AIIMS.Infrastructure.genruntimeconfig.cache
+C:\ai-ims-backend\AIIMS.Infrastructure\obj\Debug\net10.0\ref\AIIMS.Infrastructure.dll

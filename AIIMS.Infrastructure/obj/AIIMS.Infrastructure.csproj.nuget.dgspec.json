@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Medhansh Rathod\\Desktop\\medhansh\\aiims\\ai-ims-backend\\AIIMS.Infrastructure\\AIIMS.Infrastructure.csproj": {}
+    "C:\\ai-ims-backend\\AIIMS.Infrastructure\\AIIMS.Infrastructure.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Medhansh Rathod\\Desktop\\medhansh\\aiims\\ai-ims-backend\\AIIMS.Application\\AIIMS.Application.csproj": {
+    "C:\\ai-ims-backend\\AIIMS.Application\\AIIMS.Application.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Medhansh Rathod\\Desktop\\medhansh\\aiims\\ai-ims-backend\\AIIMS.Application\\AIIMS.Application.csproj",
+        "projectUniqueName": "C:\\ai-ims-backend\\AIIMS.Application\\AIIMS.Application.csproj",
         "projectName": "AIIMS.Application",
-        "projectPath": "C:\\Users\\Medhansh Rathod\\Desktop\\medhansh\\aiims\\ai-ims-backend\\AIIMS.Application\\AIIMS.Application.csproj",
-        "packagesPath": "C:\\Users\\Medhansh Rathod\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Medhansh Rathod\\Desktop\\medhansh\\aiims\\ai-ims-backend\\AIIMS.Application\\obj\\",
+        "projectPath": "C:\\ai-ims-backend\\AIIMS.Application\\AIIMS.Application.csproj",
+        "packagesPath": "C:\\Users\\WebiTecnology\\.nuget\\packages\\",
+        "outputPath": "C:\\ai-ims-backend\\AIIMS.Application\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Medhansh Rathod\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\WebiTecnology\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -32,8 +32,8 @@
           "net10.0": {
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\Medhansh Rathod\\Desktop\\medhansh\\aiims\\ai-ims-backend\\AIIMS.Domain\\AIIMS.Domain.csproj": {
-                "projectPath": "C:\\Users\\Medhansh Rathod\\Desktop\\medhansh\\aiims\\ai-ims-backend\\AIIMS.Domain\\AIIMS.Domain.csproj"
+              "C:\\ai-ims-backend\\AIIMS.Domain\\AIIMS.Domain.csproj": {
+                "projectPath": "C:\\ai-ims-backend\\AIIMS.Domain\\AIIMS.Domain.csproj"
               }
             }
           }
@@ -347,20 +347,20 @@
         }
       }
     },
-    "C:\\Users\\Medhansh Rathod\\Desktop\\medhansh\\aiims\\ai-ims-backend\\AIIMS.Domain\\AIIMS.Domain.csproj": {
+    "C:\\ai-ims-backend\\AIIMS.Domain\\AIIMS.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Medhansh Rathod\\Desktop\\medhansh\\aiims\\ai-ims-backend\\AIIMS.Domain\\AIIMS.Domain.csproj",
+        "projectUniqueName": "C:\\ai-ims-backend\\AIIMS.Domain\\AIIMS.Domain.csproj",
         "projectName": "AIIMS.Domain",
-        "projectPath": "C:\\Users\\Medhansh Rathod\\Desktop\\medhansh\\aiims\\ai-ims-backend\\AIIMS.Domain\\AIIMS.Domain.csproj",
-        "packagesPath": "C:\\Users\\Medhansh Rathod\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Medhansh Rathod\\Desktop\\medhansh\\aiims\\ai-ims-backend\\AIIMS.Domain\\obj\\",
+        "projectPath": "C:\\ai-ims-backend\\AIIMS.Domain\\AIIMS.Domain.csproj",
+        "packagesPath": "C:\\Users\\WebiTecnology\\.nuget\\packages\\",
+        "outputPath": "C:\\ai-ims-backend\\AIIMS.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Medhansh Rathod\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\WebiTecnology\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -686,20 +686,20 @@
         }
       }
     },
-    "C:\\Users\\Medhansh Rathod\\Desktop\\medhansh\\aiims\\ai-ims-backend\\AIIMS.Infrastructure\\AIIMS.Infrastructure.csproj": {
+    "C:\\ai-ims-backend\\AIIMS.Infrastructure\\AIIMS.Infrastructure.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Medhansh Rathod\\Desktop\\medhansh\\aiims\\ai-ims-backend\\AIIMS.Infrastructure\\AIIMS.Infrastructure.csproj",
+        "projectUniqueName": "C:\\ai-ims-backend\\AIIMS.Infrastructure\\AIIMS.Infrastructure.csproj",
         "projectName": "AIIMS.Infrastructure",
-        "projectPath": "C:\\Users\\Medhansh Rathod\\Desktop\\medhansh\\aiims\\ai-ims-backend\\AIIMS.Infrastructure\\AIIMS.Infrastructure.csproj",
-        "packagesPath": "C:\\Users\\Medhansh Rathod\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Medhansh Rathod\\Desktop\\medhansh\\aiims\\ai-ims-backend\\AIIMS.Infrastructure\\obj\\",
+        "projectPath": "C:\\ai-ims-backend\\AIIMS.Infrastructure\\AIIMS.Infrastructure.csproj",
+        "packagesPath": "C:\\Users\\WebiTecnology\\.nuget\\packages\\",
+        "outputPath": "C:\\ai-ims-backend\\AIIMS.Infrastructure\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Medhansh Rathod\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\WebiTecnology\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -714,11 +714,11 @@
           "net10.0": {
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\Medhansh Rathod\\Desktop\\medhansh\\aiims\\ai-ims-backend\\AIIMS.Application\\AIIMS.Application.csproj": {
-                "projectPath": "C:\\Users\\Medhansh Rathod\\Desktop\\medhansh\\aiims\\ai-ims-backend\\AIIMS.Application\\AIIMS.Application.csproj"
+              "C:\\ai-ims-backend\\AIIMS.Application\\AIIMS.Application.csproj": {
+                "projectPath": "C:\\ai-ims-backend\\AIIMS.Application\\AIIMS.Application.csproj"
               },
-              "C:\\Users\\Medhansh Rathod\\Desktop\\medhansh\\aiims\\ai-ims-backend\\AIIMS.Domain\\AIIMS.Domain.csproj": {
-                "projectPath": "C:\\Users\\Medhansh Rathod\\Desktop\\medhansh\\aiims\\ai-ims-backend\\AIIMS.Domain\\AIIMS.Domain.csproj"
+              "C:\\ai-ims-backend\\AIIMS.Domain\\AIIMS.Domain.csproj": {
+                "projectPath": "C:\\ai-ims-backend\\AIIMS.Domain\\AIIMS.Domain.csproj"
               }
             }
           }

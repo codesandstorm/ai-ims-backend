@@ -22,3 +22,15 @@ C:\Users\Medhansh Rathod\Desktop\medhansh\aiims\ai-ims-backend\AIIMS.Domain\obj\
 C:\Users\Medhansh Rathod\Desktop\medhansh\aiims\ai-ims-backend\AIIMS.Domain\obj\Debug\net10.0\refint\AIIMS.Domain.dll
 C:\Users\Medhansh Rathod\Desktop\medhansh\aiims\ai-ims-backend\AIIMS.Domain\obj\Debug\net10.0\AIIMS.Domain.pdb
 C:\Users\Medhansh Rathod\Desktop\medhansh\aiims\ai-ims-backend\AIIMS.Domain\obj\Debug\net10.0\ref\AIIMS.Domain.dll
+C:\ai-ims-backend\AIIMS.Domain\bin\Debug\net10.0\AIIMS.Domain.deps.json
+C:\ai-ims-backend\AIIMS.Domain\bin\Debug\net10.0\AIIMS.Domain.dll
+C:\ai-ims-backend\AIIMS.Domain\bin\Debug\net10.0\AIIMS.Domain.pdb
+C:\ai-ims-backend\AIIMS.Domain\obj\Debug\net10.0\AIIMS.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\ai-ims-backend\AIIMS.Domain\obj\Debug\net10.0\AIIMS.Domain.AssemblyInfoInputs.cache
+C:\ai-ims-backend\AIIMS.Domain\obj\Debug\net10.0\AIIMS.Domain.AssemblyInfo.cs
+C:\ai-ims-backend\AIIMS.Domain\obj\Debug\net10.0\AIIMS.Domain.csproj.CoreCompileInputs.cache
+C:\ai-ims-backend\AIIMS.Domain\obj\Debug\net10.0\AIIMS.Domain.sourcelink.json
+C:\ai-ims-backend\AIIMS.Domain\obj\Debug\net10.0\AIIMS.Domain.dll
+C:\ai-ims-backend\AIIMS.Domain\obj\Debug\net10.0\refint\AIIMS.Domain.dll
+C:\ai-ims-backend\AIIMS.Domain\obj\Debug\net10.0\AIIMS.Domain.pdb
+C:\ai-ims-backend\AIIMS.Domain\obj\Debug\net10.0\ref\AIIMS.Domain.dll

@@ -30,3 +30,19 @@ C:\Users\Medhansh Rathod\Desktop\medhansh\aiims\ai-ims-backend\AIIMS.Application
 C:\Users\Medhansh Rathod\Desktop\medhansh\aiims\ai-ims-backend\AIIMS.Application\obj\Debug\net10.0\refint\AIIMS.Application.dll
 C:\Users\Medhansh Rathod\Desktop\medhansh\aiims\ai-ims-backend\AIIMS.Application\obj\Debug\net10.0\AIIMS.Application.pdb
 C:\Users\Medhansh Rathod\Desktop\medhansh\aiims\ai-ims-backend\AIIMS.Application\obj\Debug\net10.0\ref\AIIMS.Application.dll
+C:\ai-ims-backend\AIIMS.Application\bin\Debug\net10.0\AIIMS.Application.deps.json
+C:\ai-ims-backend\AIIMS.Application\bin\Debug\net10.0\AIIMS.Application.dll
+C:\ai-ims-backend\AIIMS.Application\bin\Debug\net10.0\AIIMS.Application.pdb
+C:\ai-ims-backend\AIIMS.Application\bin\Debug\net10.0\AIIMS.Domain.dll
+C:\ai-ims-backend\AIIMS.Application\bin\Debug\net10.0\AIIMS.Domain.pdb
+C:\ai-ims-backend\AIIMS.Application\obj\Debug\net10.0\AIIMS.Application.csproj.AssemblyReference.cache
+C:\ai-ims-backend\AIIMS.Application\obj\Debug\net10.0\AIIMS.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\ai-ims-backend\AIIMS.Application\obj\Debug\net10.0\AIIMS.Application.AssemblyInfoInputs.cache
+C:\ai-ims-backend\AIIMS.Application\obj\Debug\net10.0\AIIMS.Application.AssemblyInfo.cs
+C:\ai-ims-backend\AIIMS.Application\obj\Debug\net10.0\AIIMS.Application.csproj.CoreCompileInputs.cache
+C:\ai-ims-backend\AIIMS.Application\obj\Debug\net10.0\AIIMS.Application.sourcelink.json
+C:\ai-ims-backend\AIIMS.Application\obj\Debug\net10.0\AIIMS.Ap.C92E3559.Up2Date
+C:\ai-ims-backend\AIIMS.Application\obj\Debug\net10.0\AIIMS.Application.dll
+C:\ai-ims-backend\AIIMS.Application\obj\Debug\net10.0\refint\AIIMS.Application.dll
+C:\ai-ims-backend\AIIMS.Application\obj\Debug\net10.0\AIIMS.Application.pdb
+C:\ai-ims-backend\AIIMS.Application\obj\Debug\net10.0\ref\AIIMS.Application.dll
